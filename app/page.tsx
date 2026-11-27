@@ -199,7 +199,6 @@ export default function Home() {
       setOrderSuccess(true);
     }
   }
-
   return (
     <div className="min-h-screen flex flex-col justify-between bg-[#08080A] text-white">
       <header className="sticky top-0 z-40 glass-card border-b border-[#D4AF37]/20">
