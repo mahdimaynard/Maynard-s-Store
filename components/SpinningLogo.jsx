@@ -82,7 +82,7 @@ export default function SpinningLogo({ size = "md", showText = true, staticMode 
               src={lionSrc}
               onError={() => setLionSrc("/logo-m.png")}
               alt="Maynard's Store Royal Lion"
-              className="w-full h-full object-cover scale-[1.19]"
+              className="w-full h-full object-cover scale-[1.15]"
             />
           </div>
         </div>
