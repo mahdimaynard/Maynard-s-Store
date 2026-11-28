@@ -68,7 +68,7 @@ export default function SpinningLogo({ size = "md", showText = true, staticMode 
 
       <div className={`relative ${dimensions} maynard-coin-box shrink-0`}>
         <div className="w-full h-full relative maynard-coin-rotator">
-          <div className="absolute inset-0 w-full h-full rounded-full overflow-hidden maynard-face border border-[#D4AF37]/50 shadow-[0_0_16px_rgba(212,175,55,0.45)] bg-black">
+          <div className="absolute inset-0 w-full h-full rounded-full overflow-hidden maynard-face maynard-back border border-[#D4AF37]/60 shadow-[0_0_22px_rgba(212,175,55,0.65)] bg-black">
             <img
               src={mSrc}
               onError={() => setMSrc("/logo-lion.png")}
